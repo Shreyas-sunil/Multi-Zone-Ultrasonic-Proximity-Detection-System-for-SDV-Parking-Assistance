@@ -1,0 +1,52 @@
+# Build outputs
+build/
+build-cmake/
+Debug/
+Release/
+*.o
+*.d
+*.su
+*.cyclo
+*.map
+*.list
+*.lst
+*.a
+*.obj
+
+# Firmware images (the curated ones in prebuilt/ are kept)
+*.elf
+*.bin
+*.hex
+!prebuilt/*.elf
+!prebuilt/*.bin
+!prebuilt/*.hex
+
+# Host test / simulation binaries
+tools/host_test/sim_ctcc
+tools/host_test/unit_tests
+tools/host_test/experiments
+*.exe
+*.out
+
+# STM32CubeIDE / Eclipse workspace state
+.metadata/
+.settings/
+*.launch
+.mxproject.bak
+RemoteSystemsTempFiles/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
