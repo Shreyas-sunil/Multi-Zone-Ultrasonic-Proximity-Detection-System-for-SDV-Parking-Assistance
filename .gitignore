@@ -50,3 +50,9 @@ __pycache__/
 # OS
 .DS_Store
 Thumbs.db
+
+# Node (document build scripts)
+node_modules/
+
+# Office lock files
+~$*
