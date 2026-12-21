@@ -56,3 +56,14 @@ node_modules/
 
 # Office lock files
 ~$*
+
+# Keil MDK build output and per-user state
+Keil/Objects/
+Keil/Listings/
+Keil/RTE/
+Keil/*.uvoptx
+Keil/*.uvguix.*
+Keil/*.scvd
+Keil/*.dep
+Keil/JLinkLog.txt
+Keil/EventRecorderStub.scvd

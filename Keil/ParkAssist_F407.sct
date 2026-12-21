@@ -1,0 +1,16 @@
+; ParkAssist_F407 scatter file for Keil MDK (armlink).
+; Matches STM32F407VGTX_FLASH.ld: code ends below flash sector 11 (0x080E0000),
+; which is kept free for the parameter table (App/Src/params.c).
+; CCM RAM (0x10000000) is not used: DMA cannot reach it.
+
+LR_IROM1 0x08000000 0x000E0000  {      ; 896 KB, sectors 0 to 10
+  ER_IROM1 0x08000000 0x000E0000  {
+   *.o (RESET, +First)
+   *(InRoot$$Sections)
+   .ANY (+RO)
+   .ANY (+XO)
+  }
+  RW_IRAM1 0x20000000 0x00020000  {    ; 128 KB SRAM
+   .ANY (+RW +ZI)
+  }
+}
