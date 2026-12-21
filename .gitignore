@@ -56,3 +56,13 @@ node_modules/
 
 # Office lock files
 ~$*
+
+# Keil MDK build output and per-user state (the .uvoptx is kept: it holds the ST-LINK and flash settings)
+MDK-ARM/Objects/
+MDK-ARM/Listings/
+MDK-ARM/RTE/
+MDK-ARM/*.uvguix.*
+MDK-ARM/*.scvd
+MDK-ARM/*.dep
+MDK-ARM/JLinkLog.txt
+MDK-ARM/EventRecorderStub.scvd

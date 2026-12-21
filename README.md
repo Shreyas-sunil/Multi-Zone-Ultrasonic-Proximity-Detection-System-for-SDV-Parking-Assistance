@@ -181,6 +181,10 @@ Ready-made images are in `prebuilt/` (same build). You can also drag `build/Park
 Build result (gcc 13.2.1, -O2): **flash 72 KB, RAM 31.4 KB**. This is within requirement R10 (at most 128 KB flash and 32 KB RAM).
 Flash sector 11 (0x080E0000) is reserved for the stored parameters.
 
+### Option C: Keil MDK (µVision 5)
+
+Open `MDK-ARM/ParkAssist_F407.uvprojx`. The layout and debug settings follow the RVCE AESD lab manual. It needs Arm Compiler 6 and the free MDK-Community licence (the image is about 70 KB, above the 32 KB limit of MDK-Lite). Steps and settings are in [`MDK-ARM/README.md`](MDK-ARM/README.md).
+
 ---
 
 ## 4. Wiring
